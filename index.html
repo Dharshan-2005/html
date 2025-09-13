@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<!-- the line above tells the which version of the html is using by the user -->
+ <!-- the html is the root element in the html file -->
+<html lang="en-US">
+    <!--the above is used to set the lang of the page  -->
+    <head>
+        <!-- we are using the meta data thatt cannot be expressed the meta data by the other -->
+        <meta charset="UTF-8">
+        <!-- stores the meta data of the page -->
+        <title>Hello world</title>
+        <!-- this tags will be act as a seo friendly tags -->
+        <meta name="Dharshan" content="nothing">
+        <meta name="decribtion" content="">
+        <!-- including the favicon -->
+         <!-- including the style sheet -->
+        <!-- <link rel="stylesheet" href="styles.css" type="text/css"> -->
+        <style>
+            table{
+                border: 1px solid black;
+                border-collapse: collapse;
+            }
+            th,td{
+                border: 1px solid black;
+            }
+        </style>
+    </head>
+    <body>
+        <!-- by using the id we will create the link to the section -->
+        <section id=1>
+        <p>Hello world</p>
+        <h1>Hello Namsate</h1>
+        <!-- to duplicate the line in the text editorr use the shift+alt+down arror -->
+        <p>Hello</p>
+        <h2>Hello Namsate</h2>
+        <h3>Hey im enjoying the coursse</h3>
+        </section>
+        <hr>
+        <!-- the html uses the white space collapsing which is the  -->
+         <!-- In HTML, multiple spaces, tabs, or newlines are treated as a single space when rendered in the browser. This behavior is called:
+
+Whitespace Collapsing -->
+<!-- beacuse the html does not for the formatting the contetn it is for the content control -->
+ <!-- we can use the &nbsp to have the white space -->
+  
+ 
+ <!-- the element which takes the whole line is called as the block level element in the html  -->
+        <p></p>
+        <div></div> <h1></h1>
+        <!-- the above are the examples of the block level element -->
+         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse, iste sed. Quae iste voluptatem a eius molestias asperiores id. Culpa ab fugit dignissimos ad error officiis distinctio <b>ducimus</b> <strong><em>tempore?</em></strong>
+         </p>
+         <!-- the ddifference between the strong and bold 
+          Screen readers stress it more when reading aloud. -->
+          <p>Hello &nbsp; Hi</p>
+          <!-- the above is  the html entity -->
+           <p>&lt; this how we can able to create the lesser &copy; &LessGreater;</p>
+           <!-- to mention the address in the web page we can use the address tag  in the ode -->
+            <!-- gives the italiced txt -->
+           <address></address>
+           <!-- Do not use it for physical addresses only (like locations on a map) unless it's contact-related. -->
+            <!-- abbr is the abrevationn -->
+
+
+            <!-- list in html -->
+             <!-- ordered list -->
+              <ol>
+                <li>Hello</li>
+                <li>Sharemarket</li>
+                <li>Hello</li>
+              </ol>
+              <!-- unordered list -->
+               <ul >
+                <li>Hello</li>
+                <li>Sharemarket</li>
+                <li>Hello</li>
+               </ul>
+               <!-- this is descreiption list with the description term and we weill give the dt which is description term and description data dd
+                 -->
+               <dl>
+                <dt>Hello</dt>
+                <dd>This is dharshan</dd>
+                <dt>Hi</dt>
+                <dd>This is dharshan</dd>
+                <dt>Frontend</dt>
+                <dd>Learning the frontend </dd>
+               </dl>
+               <dl>
+                <dt>Hello</dt>
+                <dd>This is dharshan</dd>
+                <dt>Hi</dt>
+                <dd>This is dharshan</dd>
+                <dt>Frontend</dt>
+                <dd>Learning the frontend </dd>
+               </dl>
+               <dl>
+                <dt>Hello</dt>
+                <dd>This is dharshan</dd>
+                <dt>Hi</dt>
+                <dd>This is dharshan</dd>
+                <dt>Frontend</dt>
+                <dd>Learning the frontend </dd>
+               </dl>
+
+               <!-- adding the link to the page use the anchor tag and give the href -->
+                <dl>
+                <dt>Hello</dt>
+                <dd>This is dharshan</dd>
+                <dt>Hi</dt>
+                <dd>This is dharshan</dd>
+                <dt>Frontend</dt>
+                <a href="https://youtu.be/tfN9gPFmUfA?si=hRGx48lvxAF8itG3" target="_parent"><dd>arning the frontend </dd></a>
+                <!-- the code will works in the parent pg open the link there   -->
+                <a href="https://youtu.be/tfN9gPFmUfA?si=hRGx48lvxAF8itG3" target="_blank"><dd>arning the frontend </dd></a>
+                <!-- the  above we had used the absolute reference -->
+               </dl>
+
+               <abbr title="Mozila developer">MDN</abbr>
+
+               <!-- internal linking the  page-->
+                <a href="page1.html" target="_blank">About me</a>
+
+                <!-- to do this we need to spceify the section in the code -->
+                 <!-- this is called as the internal link -->
+                <a href="#1">go to the top of the page</a>
+
+                <!-- the section tags are sematic and meaningfull to the developer and the search engine but is not the semantic  it is a generic block no added meaning in the seo-->
+
+                <!-- using the image in the file -->
+                 <br>
+                 <img src="images/car.jpg" alt="car_image" width="500px" height="500px">
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <!-- the lzy load will load the image once the page is scrolled -->
+                 <!-- this makesthe site faster -->
+                 <img src="images/truck_image.webp" alt="truck_image" loading="lazy" width="500px" hewight="500px">
+                 <!-- it is good to usethe height and width attribtute -->
+                  <!-- because the spce will be allocated to the image -->
+                   <!-- so for responsive hage the page will use  the size  -->
+                    <!-- this is cummulative ;oading-->
+
+                    <!-- figure by this we can have the  caption fro the image-->
+                     <figure>
+                        <img src="images/truck_image.webp" alt="truck_image" loading="lazy" width="500px" hewight="500px">
+                        <figcaption>This is the truck</figcaption>
+                     </figure>
+                    
+                     <!-- we can wwrap the text and gives the caption to it -->
+                     <figure>
+                        <figcaption>This is the code sample</figcaption>
+                        <code>&lt;h1&gt;Hello world!&lt;h1&gt;</code>
+                     </figure>
+
+                     <!-- semaatic tags are used to follow the formatting the code for the readiblity so it is important to design the page -->
+                     <!-- see by this makes the code more readable -->
+                     <header>
+                        <!-- inside we will have the introduction to the page -->
+                        <h1>This is the header </h1>
+                        <nav aria-labelledby="primary">
+                            <ul>Profile</ul>
+                            <ul>About</ul>
+                            <ul>Home</ul>
+                        </nav>
+                     </header>
+
+                     <main>
+                        <h1>
+                            this is the main element where the data can  be stored or the main content will be present
+                        </h1>
+                     </main>
+                     <footer>
+                        <h1>
+                            This the footer 
+                        </h1>
+                        <!-- we can also use the navaigation -->
+                     </footer>
+
+                     <!-- the div block does not have the sematic meaning it is just a box no meaning to the search engine,screen readers -->
+                      <!-- 2. <section> — Semantic Thematic Grouping
+                            Groups related content under a single theme/topic.
+
+                            Should usually have a heading (<h1>–<h6>).
+
+                            Can contain articles, paragraphs, images, etc -->
+                        <!-- <article> — Independent, Self-Contained Content
+                            Used for standalone pieces of content that can be reused or syndicated (e.g., blog posts, news articles, comments).
+
+                            Still semantic, and often contains its own heading and maybe even its own sections.
+
+                            Makes sense outside the page it’s on. -->
+                            <!-- use article when you need a paragraph -->
+                             <!-- div can be used for styling only -->
+                              <!-- the div act as a layout which will wrap the content -->
+                               <!-- we can use the aside that is related to the main content but not the main content like author details etc -->
+
+                               <aside>
+                                <!-- the details will add the drop down content -->
+                                    <details>
+                                        <!-- the summary tag will give the summary of the details -->
+                                        <summary>This is the summry tag</summary>
+                                        <p>Hello </p>
+                                        <time>8 am</time>
+                                        <!-- this sematic tag will makw the it  easier to understand -->
+                                    </details>
+                               </aside>
+
+
+                               <!-- table in the data -->
+                                <table style="border: 1px solid black;">
+                                    <caption>This  is the basic table</caption>
+                                    <thead>
+                                    <tr>
+                                        <th>
+                                            name
+                                        </th>
+                                        <th>
+                                            Marks
+                                        </th>
+                                    </tr>
+                                    <thead>
+                                        <tbody>
+                                    <tr>
+                                        <td>Dharshan</td>
+                                        <td>90</td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            Dharshan H
+                                        </td>
+                                        <td> 99</td>
+                                    </tr>
+                                    <tr>
+                                        <td colspan="2">FreeTime</td>
+                                    </tr>
+                                    
+                                    <tr>
+                                        <td rowspan="2">All other time</td>
+                                        <td>sleep</td>
+                                    </tr>
+                                    <tr>
+                                        <td>cook</td>
+                                    </tr>
+                                    </tbody>
+                                    <tfoot>
+                                        <tr>
+                                            <td colspan="2">This is the footer of the table</td>
+                                            
+                                        
+                                        </tr>
+                                    </tfoot>
+                                </table>
+
+                                <a href="form.html" style="text-decoration: none;">Contact me</a>
+
+        </body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <header>
+        <p>
+            This is the header tag
+        </p>
+    </header>
+    <main>
+        <!-- by this we will sent  the request too ther sever-->
+         <!-- the get method will show the details of the user in the query parameter -->
+          <!-- so we will use the post method -->
+        <form method="get" action="" >
+            <!-- we can also divide the feilds into the section by the using the feildset -->
+             <fieldset>
+                <!-- we can keep the names to the feild by using the legend -->
+                 <legend>Learning</legend>
+                 <!-- thee labels in html is used to define the label forthe input element -->
+                 <label for="food">chicken</label>
+                 <input type="radio" id="food" name="options" value="chicken">
+                 <label for="mutton">mutton</label>
+                 <input type="radio" id="mutton" name="options" value="mutton">
+                 <label for="fish">fish</label>
+                 <input type="radio" id="fish" name="options" value="chicken">
+                 
+                <!-- so in the output we will get the boox like element in the form when we use the feild set -->
+            <label for="firstName">FirstName</label>
+            <label for="lastname">lastname</label>
+            <!-- the name in the id should be matach with the name in the for -->
+             <!-- when the page is reloaded the focus will be on the input -->
+
+            <input type="text" name="firstName" id="firstName" placeholder="Enter the name" autocomplete="on"  required>
+            <input type="text" name="firstName" id="firstName" placeholder="Enter the name" autocomplete="off" autofocus required>
+            <br>
+            <input type="text" name="lastname" id="lastname" placeholder="Enter the name" autocomplete="on" autofocus required>
+            <!-- the required tells the user should defintely sends the data to the serve -->
+            <!-- previously entered element -->
+            <!-- we should specify the names in the json data-->
+             <label for="Password">Password</label>
+            <input type="password" name="Password" id="Password" placeholder="Enter the Password" required>
+            <label for="phone">Phone Number</label>
+            <input type="tel" name="phone" id="phone" placeholder="Enter the Phone number" required pattern="{0-9}{3}">
+            <!-- we should use the pattern to match the input value to the so that the user can able to enter the correct number -->
+            <label for="decade"></label>
+            <input type="number" name="decade" id="decade" placeholder="Enter the decade" min="1989" max="2005">
+            <!-- the min and max value is used to set the min and max value of the input feild -->
+             </fieldset>
+
+             <fieldset>
+             <label for="content"></label>
+             <!-- the id should be match with the for in the label class -->
+              <!-- the mutilple is used to give the multiple choise user can select the multiple choice-->
+            <select name="content" id="content" multiple>
+                <!-- for selecting we should give the options -->
+                 <!-- we can group  the options-->
+               <optgroup label="Learning">
+                 <option>
+                    BlockChain
+                </option>
+                <option selected>
+                    AI
+                </option>
+                </optgroup>
+                <optgroup label="Earning">
+                <option>
+                    Investing
+                </option>
+                </optgroup>
+                <!-- the options should be given -->
+            </select>
+            </fieldset>
+
+            <fieldset>
+                <legend>send me a note</legend>
+                <label for="msg">Comments?</label>
+                <!-- the text area is a long input feild  -->
+                 <!-- by keeping this  we will set the rows and  cols of the text area -->
+                <textarea id="text-area" cols="30" rows="20"></textarea>
+            </fieldset>
+            <button type="submit" >Submit</button>
+            <!-- by this we will fill the actions in the form and post the data as the post method by  using the formmethods -->
+            <button type="submit" formaction="" formmethod="post"></button>
+            <button type="reset">reset</button>
+            <details>
+                <summary>This is<mark>drop down</mark> </summary>
+                <p>Hello</p>
+            </details>
+        </form>
+    </main>
+</body>
+</html>
